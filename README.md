@@ -1,47 +1,184 @@
-<h1 align="center">Hi 👋, I'm Manish</h1>
-<h3 align="center">A passionate full-stack developer from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=manishbb&label=Profile%20views&color=0e75b6&style=flat" alt="manishbb" /> </p>
+<img src="./assets/header.svg" alt="Manish Bhamare — Full Stack & AI Engineer · open to work" width="100%" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=manishbb" alt="manishbb" /></a> </p>
+<a href="https://manishbb.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Shipping+production+AI+agents+with+LangGraph+%2B+AWS+Bedrock;Node.js+%C2%B7+NestJS+%C2%B7+Python+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+Next.js;RAG%2C+evals%2C+guardrails+%E2%80%94+AI+you+can+actually+trust;Immediate+joiner+%E2%80%94+let's+build+something" alt="Typing intro" />
+</a>
 
-<p align="left"> <a href="https://twitter.com/mrfictioncoder" target="blank"><img src="https://img.shields.io/twitter/follow/mrfictioncoder?logo=twitter&style=for-the-badge" alt="mrfictioncoder" /></a> </p>
-
-- 🔭 I’m currently working on [Jobit](https://github.com/ManishBB/jobit)
-
-- 🌱 I’m currently learning **NextJS & Rust**
-
-- 👯 I’m looking to collaborate on **JavaScript Projects**
-
-- 👨‍💻 All of my projects are available at [My Portfolio](http://manishbb.vercel.app)
-
-- 📝 I regularly write articles on [my Hashnode blog](https://manishbhamare.hashnode.dev/)
-
-- 💬 Ask me about **React, React Native, Node, MongoDB, AWS, Docker**
-
-- 📫 How to reach me **mbb7224@gmail.com**
-
-- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/12dCo7ZzSZ_iPxfHlpcmaqLcf6yuTcSAv/view?usp=sharing)
-
-- ⚡ Fun fact **I perform standup in form of storytelling & poetry**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/manishbb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="manishbb" height="30" width="40" /></a>
-<a href="https://twitter.com/mrfictioncoder" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="mrfictioncoder" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/manishbhamare7224" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="manishbhamare7224" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/9918963" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="9918963" height="30" width="40" /></a>
-<a href="https://instagram.com/desireddreamer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="desireddreamer" height="30" width="40" /></a>
-<a href="https://hashnode.com/@mrfictioncoder" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="@mrfictioncoder" height="30" width="40" /></a>
-<a href="https://medium.com/@manishbhamare" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@manishbhamare" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/desireddreamer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="desireddreamer" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/mrfictioncoder" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="mrfictioncoder" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/manishbhamare" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="manishbhamare" height="30" width="40" /></a>
+<p>
+  <a href="https://manishbb.vercel.app"><img src="https://img.shields.io/badge/Portfolio-manishbb.vercel.app-161b22?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/manishbhamare7224"><img src="https://img.shields.io/badge/LinkedIn-manishbhamare7224-161b22?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mbb7224@gmail.com"><img src="https://img.shields.io/badge/Email-mbb7224%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/status-open%20to%20work%20%C2%B7%20immediate%20joiner-161b22?style=flat-square&labelColor=161b22&color=2ea043" alt="Open to work" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://appwrite.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" alt="appwrite" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://materializecss.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=manishbb&show_icons=true&locale=en&layout=compact" alt="manishbb" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=manishbb&show_icons=true&locale=en" alt="manishbb" /></p>
+### `$ whoami`
+
+```python
+# about_me.py  —  run it, it's an agent (sort of)
+from langgraph.graph import StateGraph, END
+from typing import TypedDict
+
+
+class Engineer(TypedDict):
+    name: str
+    role: str
+    experience: str
+    stack: dict[str, list[str]]
+    shipping: list[str]
+    status: str
+
+
+manish: Engineer = {
+    "name": "Manish Bhamare",
+    "role": "Full Stack & AI Engineer",
+    "experience": "4+ years",
+    "stack": {
+        "backend":  ["Node.js", "NestJS", "Python", "FastAPI", "Celery", "Kafka"],
+        "frontend": ["React", "Next.js", "TypeScript", "Tailwind"],
+        "ai":       ["LangGraph", "LangChain", "AWS Bedrock", "RAG", "Evals", "Guardrails"],
+        "data":     ["PostgreSQL", "Redis", "MongoDB", "Pinecone", "ChromaDB"],
+        "cloud":    ["AWS", "Docker", "Terraform", "CI/CD"],
+    },
+    "shipping": [
+        "Production agents for Accor's AI Agent Store (3 of 10 live)",
+        "Agentic assistant for internal portals — navigates, raises tickets, runs ops",
+        "LLM email triage — categorize, prioritize, draft replies",
+    ],
+    "status": "open to work · immediate joiner · Pune / remote / relocation",
+}
+
+# understand -> build -> evaluate -> ship  (and loop until the evals are green)
+graph = StateGraph(Engineer)
+for step in ("understand", "build", "evaluate", "ship"):
+    graph.add_node(step, lambda s: s)
+graph.set_entry_point("understand")
+graph.add_edge("understand", "build")
+graph.add_edge("build", "evaluate")
+graph.add_conditional_edges("evaluate", lambda s: "ship" if s else "build")
+graph.add_edge("ship", END)
+
+graph.compile().invoke(manish)  # -> 🚀
+```
+
+---
+
+### `$ manish.career --trace`
+
+```text
+career_trace · 4+ yrs                                                     impact         when
+├─ [AGENT]    ITC Infotech  Accor AI Agent Store · Bedrock + LangGraph    3/10 live      2026
+│  ├─ [RAG]                 Portal assistant · ChromaDB · multimodal RAG  shipped        2026
+│  └─ [LLM]                 Email triage · labels · priority · drafts     shipped        2026
+├─ [PIPELINE] TexAu         gen.visalaw.ai · NestJS + FastAPI + Celery    latency −40%   2025–26
+├─ [DB]       ZYKRR         CX analytics · Postgres materialized views    queries −50%   2024–25
+└─ [API]      Box Ventures  E-commerce + CRM · CI/CD                      releases −45%  2022–24
+
+● all checks passed · 4/4 roles shipped                                   [ HIRE ME ]
+```
+
+---
+
+### How I build agentic systems
+
+```mermaid
+flowchart LR
+    U([User / Event]) --> R{{Router agent}}
+    R -->|knowledge| RAG[(RAG<br/>vector DB)]
+    R -->|actions| T[Tools<br/>tickets · APIs · DB]
+    R -->|reasoning| L[LLM<br/>AWS Bedrock / OpenAI]
+    RAG --> L
+    T --> L
+    L --> G[Guardrails<br/>+ evals]
+    G -->|pass| P([Production])
+    G -->|fail| R
+    P -.->|traces| O[LangSmith<br/>observability]
+    O -.-> R
+
+    classDef base fill:transparent,stroke:#8b949e,stroke-width:1px;
+    classDef accent fill:transparent,stroke:#a78bfa,stroke-width:1.5px;
+    class U,RAG,T,L,O base;
+    class R,G,P accent;
+```
+
+---
+
+### Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,ts,js,py,fastapi,react,nextjs,tailwind&theme=dark" alt="Languages and frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,kafka,supabase,graphql,aws,azure,docker,kubernetes&theme=dark" alt="Data and cloud" /><br/>
+  <img src="https://skillicons.dev/icons?i=terraform,nginx,githubactions,jest,git,linux,vercel,java,go&theme=dark" alt="DevOps and tools" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LangGraph-161b22?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/LangChain-161b22?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/AWS%20Bedrock-161b22?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Bedrock" />
+  <img src="https://img.shields.io/badge/OpenAI-161b22?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Pinecone-161b22?style=flat-square&logoColor=white" alt="Pinecone" />
+  <img src="https://img.shields.io/badge/ChromaDB-161b22?style=flat-square&logoColor=white" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/LangSmith-161b22?style=flat-square&logoColor=white" alt="LangSmith" />
+  <img src="https://img.shields.io/badge/Pytest-161b22?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
+  <img src="https://img.shields.io/badge/Stripe-161b22?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
+</p>
+
+---
+
+### Certifications & wins
+
+| | |
+|---|---|
+| ☁️ **AWS Certified AI Practitioner** (AIF-C01) | 🥈 **Smart India Hackathon** — National Finals Runner-Up (DRDO) |
+| ☁️ **Microsoft Azure Fundamentals** (AZ-900) | 🏆 **PMC Innovation Hackathon** — Winner |
+| 🎓 **B.E. Computer Science** — GPA 9.1 / 10 | ⭐ **HackerRank** — 6-star problem solver |
+
+---
+
+### Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ManishBB&hide_border=true&background=0D1117&stroke=30363D&ring=A78BFA&fire=A78BFA&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=A78BFA&sideLabels=8B949E&dates=8B949E" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ManishBB&hide_border=true&background=FFFFFF&stroke=D0D7DE&ring=6965E6&fire=6965E6&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=6965E6&sideLabels=656D76&dates=656D76" />
+  <img src="https://streak-stats.demolab.com?user=ManishBB&hide_border=true" alt="GitHub streak" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ManishBB/ManishBB/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ManishBB/ManishBB/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ManishBB/ManishBB/output/github-snake.svg" />
+</picture>
+
+</div>
+
+---
+
+<details>
+<summary><b>More about me</b></summary>
+<br/>
+
+- 🔭 Currently building production agents and exploring **AI security, guardrails & red-teaming**
+- 💬 Ask me about **Node.js, NestJS, Python, LangGraph, RAG, PostgreSQL performance, AWS**
+- 📝 I write on [Hashnode](https://manishbhamare.hashnode.dev/), [Medium](https://medium.com/@manishbhamare) and [dev.to](https://dev.to/manishbb)
+- ⚡ Fun fact: I perform **stand-up as storytelling & poetry**
+
+**Elsewhere:**
+[Stack Overflow](https://stackoverflow.com/users/9918963) ·
+[LeetCode](https://www.leetcode.com/mrfictioncoder) ·
+[HackerRank](https://www.hackerrank.com/desireddreamer) ·
+[GeeksforGeeks](https://auth.geeksforgeeks.org/user/manishbhamare) ·
+[X / Twitter](https://twitter.com/mrfictioncoder) ·
+[Instagram](https://instagram.com/desireddreamer)
+
+</details>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=manishbb&label=profile%20views&color=161b22&style=flat-square" alt="Profile views" />
+</p>
